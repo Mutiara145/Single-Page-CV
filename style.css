@@ -1,0 +1,67 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  margin: 1em;
+  padding: 2em;
+  border: 2px solid black;
+}
+
+main {
+  border-top: 2px solid black;
+  margin-left: 2em;
+  margin-right: 2em;
+  margin-top: 2em;
+}
+
+h1,
+h3,
+h4 {
+  font-weight: 500;
+}
+
+.footer {
+  margin: 1em 2em;
+}
+
+.navbar {
+  margin-top: 1em;
+  margin-bottom: 1em;
+}
+
+.keterangan,
+.skills,
+.school,
+.contact,
+.company-pertama {
+  margin-bottom: 2em;
+}
+
+.keterangan h4,
+.education h4,
+.experience h4,
+.skills h4 {
+  margin-bottom: 0.5em;
+}
+
+h4 {
+  color: #59ac77;
+}
+
+ul {
+  padding-left: 1.5em;
+  padding-top: 0.5em;
+  padding-bottom: 0.5em;
+}
+
+li {
+  padding-bottom: 0.3em;
+}
+
+h3 {
+  color: #4988c4;
+}
